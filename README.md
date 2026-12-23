@@ -15,6 +15,10 @@
 
 <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=00FF9D&center=true&vCenter=true&width=700&lines=Building+production-grade+LLM+and+RAG+systems;LangChain+LangGraph+and+MCP+specialist;Turning+prompts+into+deployed+products" alt="Typing SVG"/>
 
+<br/>
+
+<img src="https://visitor-badge.laobi.icu/badge?page_id=Himanshu-1516.Himanshu-1516&left_text=Total%20Profile%20Views&left_color=%230D1117&right_color=%2300875A" height="28" alt="Total profile views"/>
+
 </div>
 
 ---
@@ -94,6 +98,7 @@ I'm a **GenAI Engineer** based in Gurugram, India, focused on building real, pro
       </p>
       <p align="center">
         <img src="https://img.shields.io/github/stars/Himanshu-1516/advance-Rag?style=social"/>
+        <img src="https://visitor-badge.laobi.icu/badge?page_id=Himanshu-1516.advance-Rag&left_text=Total%20Views&left_color=%230D1117&right_color=%2300875A&query_only=true" alt="advance-Rag total views"/>
       </p>
     </td>
     <td width="50%" valign="top">
@@ -111,6 +116,7 @@ I'm a **GenAI Engineer** based in Gurugram, India, focused on building real, pro
       </p>
       <p align="center">
         <img src="https://img.shields.io/github/stars/Himanshu-1516/Omnicart-AI?style=social"/>
+        <img src="https://visitor-badge.laobi.icu/badge?page_id=Himanshu-1516.Omnicart-AI&left_text=Total%20Views&left_color=%230D1117&right_color=%2300875A&query_only=true" alt="Omnicart-AI total views"/>
       </p>
     </td>
   </tr>
