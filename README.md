@@ -88,7 +88,7 @@ My focus is on developing reliable, scalable, and production-oriented AI systems
 
 ### 1. 🔍 Advanced Hybrid RAG System
 
-<a href="https://github.com/Himanshu-1516/advance-Rag">
+<a href="https://github.com/Himanshu-1516/neural-rag">
 <img src="https://img.shields.io/badge/VIEW%20PROJECT-00FF9D?style=for-the-badge&logo=github&logoColor=black"/>
 </a>
 <img src="https://img.shields.io/github/stars/Himanshu-1516/advance-Rag?style=for-the-badge&logo=github&label=Stars&color=yellow"/>
